@@ -90,3 +90,5 @@ credit risk. The swing is not part of the daily book. Never a substitute for an 
 
 `pip install -e ".[test]"`, `pytest` (offline, synthetic data), `python scripts/run_study.py` (downloads TTF=F
 to `data/`, which is not committed; under half an hour on one core).
+
+Code: MIT licence. Data keep the licences of their sources.
